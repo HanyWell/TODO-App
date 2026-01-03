@@ -1,0 +1,65 @@
+## **ENGLISH EXPLANATION:**
+
+This is the file where your tasks are stored. It uses JSON format, which is:
+- Easy to read and understand
+- Easy to convert between JavaScript and PHP
+- Structured and organized
+
+The structure of each task:
+```
+{
+  "id": 1234567890,        // Unique identifier (Unikátny identifikátor)
+  "text": "Buy milk",      // Task description (Popis úlohy)
+  "completed": false,      // Is task done? (Je úloha hotová?)
+  "created_at": "2024-01-03 10:30:45"  // When was it created (Kedy bola vytvorená)
+}
+```
+
+---
+
+## **SLOVENSKÉ VYSVETLENIE:**
+
+Toto je súbor kde sa tvoje úlohy ukladajú. Používa JSON formát, ktorý je:
+- Ľahko čitateľný a zrozumiteľný
+- Ľahko konvertovateľný medzi JavaScriptom a PHP
+- Štruktúrovaný a organizovaný
+
+Štruktúra každej úlohy:
+```
+{
+  "id": 1234567890,        // Unikátny identifikátor
+  "text": "Kúp mlieko",     // Popis úlohy
+  "completed": false,      // Je úloha hotová?
+  "created_at": "2024-01-03 10:30:45"  // Kedy bola vytvorená
+}
+```
+
+---
+
+## **FILE: tasks.json**
+
+Create a file named `tasks.json` in the same folder as `index.php` with this content:
+
+Vytvor súbor `tasks.json` v tej istej zložke ako `index.php` s týmto obsahom:
+
+```json
+[
+  {
+   "id": 1704276600,
+   "text": "Learn PHP basics | Naučiť sa základy PHP",
+    "completed": false,
+    "created_at": "2024-01-03 09:00:00"
+  },
+  {
+   "id": 1704276700,
+    "text": "Create a TODO app | Vytvoriť TODO aplikáciu",
+    "completed": false,
+    "created_at": "2024-01-03 09:15:00"
+  },
+  {
+    "id": 17042767200,
+    "text": "Understand JSON | Pochopiť JSON",
+    "completed": true,
+    "created_at": "2024-01-03 09:30:00"
+  }
+]
